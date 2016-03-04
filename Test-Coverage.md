@@ -13,7 +13,7 @@ to run the tests please type the following (on mac/linux):
 ###Integration tests
 to run the tests please type the following (on mac/linux):
 ```sh
-./gradlew toggle-sample:installDebugAndroidTest
+./gradlew toggle-sample:connectedDebugAndroidTest
 ```
 #####Coverage
 - Integration tests (using Espresso) for the basic setConfig (cached, local and network) and feature check methods. These tests can be found in the sample project.
