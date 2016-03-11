@@ -38,7 +38,7 @@ In case a default state was not mentioned in the request and a configuration was
 - getLatest(): checks for the latest Config before returning the state (only valid for URL powered configs)
 - defaultState(String defaultState): sets the default state of this request
 
-For more information do check the [implementation of CheckRequest.Builder](https://github.com/triveous/Feature-Toggle/blob/master/toggle/src/main/java/cc/soham/toggle/CheckRequest.java)
+For more information do check the [implementation of CheckRequest.Builder](https://github.com/s0h4m/toggle/blob/master/toggle/src/main/java/cc/soham/toggle/CheckRequest.java)
 
 ####How to interpret a response to a check?
 
